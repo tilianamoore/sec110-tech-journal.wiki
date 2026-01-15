@@ -1,5 +1,5 @@
-Project: create a tech journal using the github wiki.
-Description:using the github wiki create a tech journal.
+Project: create a tech journal using the github wiki.  
+Description:using the github wiki create a tech journal.  
 Actions taken:
 1. In the search engine I searched Github
 2. Once at the github home page I proceeded to login to my account on the school PC
