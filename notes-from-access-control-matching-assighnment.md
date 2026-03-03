@@ -1,4 +1,4 @@
-DAC: discretionary access control - the owner/owners are able to determine which individuals or party's have access to the resources they provide (like document permissions on word or google docs)
-MAC: mandatory access control - individuals are given credentials with a specific clearance level that determines what information they have access to.  
+DAC: discretionary access control - the owner/owners are able to determine which individuals or party's have access to the resources they provide (like document permissions on word or google docs)  
+MAC: mandatory access control - individuals are given credentials with a specific clearance level that determines what information they have  access to.  
 RBAC: Role based access control - based on a position or job or position like someone in a treasury seat will have access to the company financial data but if its an engineering company they wont have access to blueprints or notes that the engineers would and the engineers wont have access to the financial data.  
 ABAC: attribute based access control - there are specific specifications for access such as a time frame or location that must be met to have access to a system.  
