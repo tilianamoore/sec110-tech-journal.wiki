@@ -16,4 +16,8 @@ command to display the contents of a file: cat file.txt
 command to relocate a file to a new directory: mv file.txt (path)  
 command to make a copy of a file in the current directory in a different directory: cp file.txt (path)  
 command to delete a specified directory or file: rm (name of directory or file)  
-command to delete a directory and all subsequent files and subdirectorys: rm (directory name) -r  
+command to delete a directory and all subsequent files and subdirectories: rm (directory name) -r  
+command to elevate to root privileges: sudo -i  
+command to tell you if apache is running: sudo systemctl status apache2  
+command to start apache is its not running: sudo systemctl start apache2  
+command to restart apache: sudo systemctl restart apache2  
